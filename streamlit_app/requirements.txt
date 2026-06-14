@@ -1,5 +1,0 @@
-requests
-streamlit
-torch
-transformers
-# 'os' is part of the Python standard library and should not be listed here
